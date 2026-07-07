@@ -1,0 +1,19 @@
+id: VD
+tier: dossier
+regulation_level: in_revision
+rules:
+- ref: LVLEne (neu)
+  in_force_since: '2027-01-01'
+  summary_de: Neue Energiegesetzgebung am 3.2.2026 verabschiedet, in Kraft ab Jan 2027; keine RZ-spezifischen
+    Artikel in den gesichteten Quellen gefunden
+  summary_en: New energy act adopted 3 Feb 2026, in force from Jan 2027; no DC-specific articles found
+    in reviewed sources
+  source: https://www.vd.ch/djes/projet-de-loi-sur-lenergie
+politics:
+- type: local_opposition
+  ref: Saint-Triphon
+  status_de: RZ-Projekt nach 6 Einsprachen (u.a. Pro Natura) seit Ende 2023 faktisch blockiert
+  status_en: DC project de facto blocked since late 2023 after 6 objections (incl. Pro Natura)
+note_de: null
+note_en: null
+last_reviewed: '2026-07-02'

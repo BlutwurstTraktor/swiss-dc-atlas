@@ -1,0 +1,27 @@
+id: ch-zh-glattfelden-vantage
+name: Vantage Glattfelden
+operator: vantage
+category: colo_global
+status: operating
+canton: ZH
+municipality: Glattfelden
+location_precision: municipality
+it_power_mw: 36
+commissioning_year: null
+cooling: unknown
+heat_reuse:
+  status: unknown
+power_sourcing:
+  disclosure: unknown
+water_use:
+  disclosure: not_published
+pue:
+  disclosure: not_published
+open_questions:
+- de: 'Ca. 25 Arbeitsplaetze gemaess Betreiber: wie ist die lokale Wertschoepfung einzuordnen?'
+  en: 'Approx. 25 jobs according to the operator: how should local value creation be assessed?'
+sources:
+- url: https://algorithmwatch.ch/de/recherche-rechenzentren-schweiz/
+  title: AlgorithmWatch CH research, 16.11.2025 (CC BY 4.0)
+  accessed: '2026-07-02'
+last_reviewed: '2026-07-02'

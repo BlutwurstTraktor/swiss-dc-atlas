@@ -1,0 +1,31 @@
+id: ch-zh-dielsdorf-green
+name: Green Metro Campus Dielsdorf
+operator: green
+category: colo_global
+status: under_construction
+canton: ZH
+municipality: Dielsdorf
+location_precision: municipality
+it_power_mw: 35
+commissioning_year: null
+cooling: unknown
+heat_reuse:
+  status: agreed
+  partner: energie360
+  note_de: Abwaerme fuer bis zu 2000 Haushalte in Daellikon; Leitung nach Regensdorf im Bau
+  note_en: Waste heat for up to 2,000 households in Daellikon; pipeline to Regensdorf under construction
+power_sourcing:
+  disclosure: unknown
+water_use:
+  disclosure: not_published
+pue:
+  disclosure: not_published
+open_questions: []
+sources:
+- url: https://www.energie360.ch/de/verbund/dielsdorf/
+  title: Energieverbund Dielsdorf, Energie 360
+  accessed: '2026-07-02'
+- url: https://www.green.ch/en/about-green/how-we-act/heating-network
+  title: Green heating network page
+  accessed: '2026-07-02'
+last_reviewed: '2026-07-02'

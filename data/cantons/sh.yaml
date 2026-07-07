@@ -1,0 +1,14 @@
+id: SH
+tier: extended
+regulation_level: in_revision
+rules: []
+politics:
+- type: motion
+  ref: Motion Abwaermenutzung RZ (Kantonsrat SH)
+  status_de: 'Angenommen: grosse Anlagen sollen mindestens 50% der Abwaerme nutzen; Umsetzung offen'
+  status_en: 'Adopted: large facilities shall reuse at least 50% of waste heat; implementation pending'
+note_de: 'Konfliktfall Beringen (Stack, 36 MW): Bewilligung ohne UVP in ca. 3 Monaten, Wasserbezug und
+  Abwaermequote umstritten; Energieplanung wird ueberarbeitet, zusaetzliche Windkraft geplant'
+note_en: 'Beringen conflict case (Stack, 36 MW): permit without EIA in approx. 3 months, water use and
+  heat reuse share contested; cantonal energy plan under revision, additional wind power planned'
+last_reviewed: '2026-07-02'

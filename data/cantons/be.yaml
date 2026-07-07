@@ -1,0 +1,13 @@
+id: BE
+tier: dossier
+regulation_level: muken_standard
+rules:
+- ref: KEnG / KEnV
+  in_force_since: null
+  summary_de: MuKEn-basierte Abwaermebestimmungen; keine RZ-spezifischen Regeln gefunden
+  summary_en: MuKEn-based waste heat provisions; no DC-specific rules found
+  source: https://www.belex.sites.be.ch/app/de/texts_of_law/741.1
+politics: []
+note_de: Keine Grossprojekte in den gesichteten Quellen; ewb positioniert sich als RZ-Dienstleister
+note_en: No large projects in reviewed sources; ewb positions itself as a DC service provider
+last_reviewed: '2026-07-02'

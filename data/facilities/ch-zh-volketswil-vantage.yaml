@@ -1,0 +1,37 @@
+id: ch-zh-volketswil-vantage
+name: Vantage Campus Volketswil
+operator: vantage
+category: colo_global
+status: planned
+canton: ZH
+municipality: Volketswil
+location_precision: municipality
+it_power_mw: 100
+commissioning_year: 2028
+cooling: unknown
+heat_reuse:
+  status: agreed
+  partner: energie360
+  note_de: Energieverbund fuer ueber 7000 Haushalte in Volketswil, Greifensee, Schwerzenbach und Effretikon
+    geplant
+  note_en: District heating for over 7,000 households in Volketswil, Greifensee, Schwerzenbach and Effretikon
+    planned
+power_sourcing:
+  disclosure: unknown
+water_use:
+  disclosure: not_published
+pue:
+  disclosure: not_published
+open_questions:
+- de: Wer traegt das Restwertrisiko des Waermenetzes bei Betriebsende des RZ?
+  en: Who carries the residual value risk of the heat network if the DC closes?
+- de: 'Netzanschluss: neues Unterwerk erforderlich, Zeitplan?'
+  en: 'Grid connection: new substation required, timeline?'
+sources:
+- url: https://www.energie360.ch/de/verbund/volketswil/
+  title: Energieverbund Volketswil, Energie 360
+  accessed: '2026-07-02'
+- url: https://algorithmwatch.ch/de/recherche-rechenzentren-schweiz/
+  title: AlgorithmWatch CH research, 16.11.2025 (CC BY 4.0)
+  accessed: '2026-07-02'
+last_reviewed: '2026-07-02'

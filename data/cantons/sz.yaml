@@ -1,0 +1,12 @@
+id: SZ
+tier: dossier
+regulation_level: in_revision
+rules: []
+politics:
+- type: revision
+  ref: Teilrevision kantonales Energiegesetz
+  status_de: In Vernehmlassung; keine RZ-spezifischen Bestimmungen bekannt
+  status_en: In consultation; no DC-specific provisions known
+note_de: Keine relevanten RZ-Projekte in den gesichteten Quellen gefunden
+note_en: No relevant DC projects found in reviewed sources
+last_reviewed: '2026-07-02'

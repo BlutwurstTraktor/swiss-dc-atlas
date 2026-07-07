@@ -1,0 +1,43 @@
+description: External authoritative data layers. Reference, do not replicate.
+layers:
+- id: bfe-hslu-2025
+  topic: electricity
+  title: 'BFE/HSLU survey: electricity use and efficiency of Swiss data centers (2025)'
+  url: https://www.bfe.admin.ch
+  license: open, cite
+  note: '2024: ~2.1 TWh (~3.6% of national consumption); 2030 forecast 2.5-3.2 TWh'
+- id: swissgrid-2040
+  topic: grid
+  title: Swissgrid Strategic Grid 2040
+  url: https://www.swissgrid.ch
+  license: cite only
+- id: energieschweiz-thermal
+  topic: heat
+  title: 'EnergieSchweiz: thermal networks and DC guidance for municipalities'
+  url: https://www.energieschweiz.ch/gemeinden/information-gemeinden/ratgeber-rechenzentren/
+  license: open, cite
+- id: zh-gis
+  topic: heat
+  title: GIS browser canton ZH (heat network layers)
+  url: https://maps.zh.ch
+  license: open, cite
+- id: bakom-breitband
+  topic: connectivity
+  title: BAKOM broadband atlas
+  url: https://map.geo.admin.ch
+  license: open, cite
+- id: algorithmwatch-2025
+  topic: cross
+  title: 'AlgorithmWatch CH: data center research (Nov 2025)'
+  url: https://algorithmwatch.ch/de/recherche-rechenzentren-schweiz/
+  license: CC BY 4.0 (reusable with attribution)
+- id: d4project
+  topic: tech
+  title: 'D4 Project: open source documentation of a heat-recovering DC'
+  url: https://d4project.org/
+  license: open documentation
+- id: uvek-mantelerlass
+  topic: law
+  title: Federal electricity supply act (in force 1 Jan 2025)
+  url: https://www.uvek.admin.ch
+  license: cite only

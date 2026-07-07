@@ -1,0 +1,33 @@
+id: ch-zh-opfikon-ruemlang-digital-realty
+name: Digital Realty Zurich Campus (ZUR1-4)
+operator: digital-realty
+category: colo_global
+status: under_construction
+canton: ZH
+municipality: Opfikon/Ruemlang
+location_precision: municipality
+it_power_mw: 55
+commissioning_year: 2028
+cooling: hybrid
+heat_reuse:
+  status: agreed
+  partner: ebl
+  note_de: 'Energieverbund Airport City (mit EBL und Energie Opfikon): rund 7 MW Abwaerme via Grosswaermepumpen,
+    7.7 km Fernwaermenetz geplant; ZUR4 mit Wasserkuehlungs-Stockwerk fuer KI-Workloads'
+  note_en: 'Airport City energy network (with EBL and Energie Opfikon): approx. 7 MW waste heat via large
+    heat pumps, 7.7 km district heating network planned; ZUR4 includes a water-cooled floor for AI workloads'
+power_sourcing:
+  disclosure: unknown
+water_use:
+  disclosure: not_published
+pue:
+  disclosure: not_published
+open_questions: []
+sources:
+- url: https://www.zh.ch/content/dam/zhweb/bilder-dokumente/themen/planen-bauen/bauvorschriften/bauvorschriften-im-energiebereich/energetische-bauvorschriften/merkblaetter/2023_rechenzentren_v1.pdf
+  title: AWEL report Rechenzentren 2023, ch. 3.2
+  accessed: '2026-07-02'
+- url: https://algorithmwatch.ch/de/recherche-rechenzentren-schweiz/
+  title: AlgorithmWatch CH research, 16.11.2025 (CC BY 4.0)
+  accessed: '2026-07-02'
+last_reviewed: '2026-07-02'

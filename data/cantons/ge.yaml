@@ -1,0 +1,12 @@
+id: GE
+tier: dossier
+regulation_level: muken_standard
+rules: []
+politics:
+- type: partnership
+  ref: Etat de Geneve / SIG / Infomaniak
+  status_de: Steuerung ueber staatliche Partnerschaft statt Spezialregulierung; D4 als Modellprojekt
+  status_en: Governance via state partnership rather than specific regulation; D4 as flagship project
+note_de: 'Fernwaerme-Kontext: SIG-Netze, Genilac; Microsoft-KI-Ausbau betrifft auch GE'
+note_en: 'District heating context: SIG networks, Genilac; Microsoft AI expansion also affects GE'
+last_reviewed: '2026-07-02'

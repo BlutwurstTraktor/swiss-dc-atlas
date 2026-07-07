@@ -1,0 +1,30 @@
+id: ch-zh-winterthur-vantage
+name: Vantage Winterthur (Neuhegi)
+operator: vantage
+category: colo_global
+status: under_construction
+canton: ZH
+municipality: Winterthur
+location_precision: municipality
+it_power_mw: 40
+commissioning_year: null
+cooling: air
+heat_reuse:
+  status: agreed
+  partner: stadtwerk-winterthur
+  note_de: Abwaerme (ca. 24 Grad) wird in der staedtischen Energiezentrale Neuhegi per Waermepumpe auf
+    70 Grad gehoben und in ein neues Waermenetz eingespeist
+  note_en: Waste heat (approx. 24 C) is lifted to 70 C by heat pumps in the municipal Neuhegi energy hub
+    and fed into a new heat network
+power_sourcing:
+  disclosure: unknown
+water_use:
+  disclosure: not_published
+pue:
+  disclosure: not_published
+open_questions: []
+sources:
+- url: https://stadt.winterthur.ch/gemeinde/verwaltung/stadtkanzlei/kommunikation-stadt-winterthur/medienmitteilungen-stadt-winterthur/stadtrat-setzt-prioritaeten-beim-ausbau-der-staedtischen-waermenetze
+  title: City of Winterthur press release
+  accessed: '2026-07-02'
+last_reviewed: '2026-07-02'

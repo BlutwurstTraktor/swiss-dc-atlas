@@ -1,0 +1,41 @@
+id: ch-ge-plan-les-ouates-infomaniak-d4
+name: Infomaniak D4
+operator: infomaniak
+category: enterprise_large
+status: operating
+canton: GE
+municipality: Plan-les-Ouates
+location_precision: municipality
+it_power_mw: null
+commissioning_year: 2024
+cooling: hybrid
+heat_reuse:
+  status: operating
+  partner: sig
+  note_de: 100% Waermerueckgewinnung ins Fernwaermenetz La Chapelle-Les Sciers, bis 6000 Haushalte, 20-Jahres-Vertrag;
+    WP heben 40-45 Grad auf 67-85 Grad
+  note_en: 100% heat recovery into the La Chapelle-Les Sciers district heating network, up to 6,000 households,
+    20-year contract; heat pumps lift 40-45 C to 67-85 C
+power_sourcing:
+  disclosure: published
+  note_de: Gemaess Betreiber 100% erneuerbar
+  note_en: 100% renewable according to operator
+water_use:
+  disclosure: published
+  note_de: Geschlossener Kreislauf, keine Verdunstungskuehlung gemaess Betreiber
+  note_en: Closed loop, no evaporative cooling according to operator
+pue:
+  disclosure: published
+  note_de: Live-Monitoring PUE/ERF auf d4project.org
+  note_en: Live PUE/ERF monitoring on d4project.org
+open_questions:
+- de: Uebertragbarkeit des Modells auf Colocation-Betreiber ohne eigene Hardware?
+  en: Is the model transferable to colocation operators without control over hardware?
+sources:
+- url: https://d4project.org/
+  title: D4 Project (open source documentation)
+  accessed: '2026-07-02'
+- url: https://ww2.sig-ge.ch/actualites/infomaniak-sig-et-letat-de-geneve-inaugurent-un-data-center-revalorisant-100-de-son
+  title: SIG press release, 27.01.2025
+  accessed: '2026-07-02'
+last_reviewed: '2026-07-02'

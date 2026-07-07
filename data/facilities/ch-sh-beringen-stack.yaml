@@ -1,0 +1,41 @@
+id: ch-sh-beringen-stack
+name: Stack Infrastructure Beringen
+operator: stack-infrastructure
+category: colo_global
+status: under_construction
+canton: SH
+municipality: Beringen
+location_precision: municipality
+it_power_mw: 36
+commissioning_year: null
+cooling: unknown
+heat_reuse:
+  status: none
+  note_de: 'Machbarkeitsstudie 2022: nur ca. 30% der Abwaerme lokal absetzbar; Konzept mit unterirdischem
+    Saisonspeicher und WP-Aufwertung auf 85 Grad (ca. 58 Mio. CHF) in Diskussion, Zustaendigkeiten offen'
+  note_en: '2022 feasibility study: only approx. 30% of waste heat can be used locally; concept with underground
+    seasonal storage and heat pump upgrade to 85 C (approx. CHF 58m) under discussion, responsibilities
+    unresolved'
+power_sourcing:
+  disclosure: unknown
+water_use:
+  disclosure: published
+  note_de: Nach Verhandlungen ca. 55000 m3/a aus dem oeffentlichen Trinkwassernetz (urspruengliches Gesuch
+    300000-400000 m3/a)
+  note_en: After negotiations approx. 55,000 m3/a from the public drinking water network (original request
+    300,000-400,000 m3/a)
+pue:
+  disclosure: not_published
+open_questions:
+- de: 'Keine UVP-Pflicht fuer RZ in der UVPV: Regulierungsluecke?'
+  en: 'No EIA obligation for DCs in the ordinance: regulatory gap?'
+- de: Wer finanziert und betreibt den Saisonspeicher?
+  en: Who finances and operates the seasonal heat storage?
+sources:
+- url: https://sh.ch/CMS/Webseite/Kanton-Schaffhausen/Beh-rde/Verwaltung/Baudepartement-16727111-DE.html
+  title: Canton SH, Baudepartement documents
+  accessed: '2026-07-02'
+- url: https://algorithmwatch.ch/de/recherche-rechenzentren-schweiz/
+  title: AlgorithmWatch CH research, 16.11.2025 (CC BY 4.0)
+  accessed: '2026-07-02'
+last_reviewed: '2026-07-02'

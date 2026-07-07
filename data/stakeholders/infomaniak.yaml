@@ -1,0 +1,6 @@
+id: infomaniak
+name: Infomaniak
+type: operator
+role_de: Cloud-Anbieter mit eigenen RZ (Owner-Operator)
+role_en: Cloud provider running its own DCs (owner-operator)
+url: https://www.infomaniak.com

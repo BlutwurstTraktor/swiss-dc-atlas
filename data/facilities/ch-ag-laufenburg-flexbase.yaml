@@ -1,0 +1,30 @@
+id: ch-ag-laufenburg-flexbase
+name: FlexBase AI data center Laufenburg
+operator: flexbase
+category: colo_global
+status: planned
+canton: AG
+municipality: Laufenburg
+location_precision: municipality
+it_power_mw: null
+commissioning_year: null
+cooling: direct_on_chip
+heat_reuse:
+  status: agreed
+  note_de: Betreiber will KI-Kapazitaet explizit an Abwaermenutzung und Fernwaerme-Einbindung knuepfen
+  note_en: Operator states AI capacity will be made conditional on waste heat use and district heating
+    integration
+power_sourcing:
+  disclosure: unknown
+water_use:
+  disclosure: not_published
+pue:
+  disclosure: not_published
+open_questions:
+- de: Anschlussleistung und Stromverbrauch nach Endausbau?
+  en: Connection capacity and electricity consumption at full build-out?
+sources:
+- url: https://algorithmwatch.ch/de/recherche-rechenzentren-schweiz/
+  title: AlgorithmWatch CH research, 16.11.2025 (CC BY 4.0)
+  accessed: '2026-07-02'
+last_reviewed: '2026-07-02'

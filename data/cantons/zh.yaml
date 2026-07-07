@@ -1,0 +1,26 @@
+id: ZH
+tier: dossier
+regulation_level: dc_specific
+rules:
+- ref: Par. 30a Abs. 2 BBV I
+  in_force_since: '2022-09-01'
+  summary_de: 'Abgabepflicht: nicht selbst nutzbare Abwaerme ueber 2 GWh/a ist Dritten zu Gestehungskosten
+    anzubieten (anschlussfaehige Bereitstellung)'
+  summary_en: 'Duty to offer: waste heat above 2 GWh/a that cannot be used on site must be offered to
+    third parties at production cost (connection-ready provision)'
+  source: https://www.zhlex.zh.ch/Erlass.html?Open&Ordnr=700.21
+- ref: Par. 13a EnerG (Grossverbraucher)
+  in_force_since: null
+  summary_de: RZ gelten i.d.R. als Grossverbraucher (>0.5 GWh/a); Zielvereinbarungen ueblich
+  summary_en: DCs usually qualify as large consumers (>0.5 GWh/a); target agreements are common
+  source: https://www.zhlex.zh.ch/Erlass.html?Open&Ordnr=730.1
+politics:
+- type: postulate
+  ref: KR-Nr. 315/2022 (Nachhaltige Datencenter)
+  status_de: AWEL-Bericht 2023 liegt vor; Anschlusspflicht (Modifikation Par. 295 PBG) nicht umgesetzt,
+    Stand unklar
+  status_en: AWEL report 2023 published; connection obligation (amendment of s. 295 PBG) not implemented,
+    status unclear
+note_de: 'Groesster RZ-Standort der Schweiz; Netzanschluss ist der Engpass (EKZ: >100 Anfragen in 5 Jahren)'
+note_en: 'Largest DC hub in Switzerland; grid connection is the bottleneck (EKZ: >100 requests in 5 years)'
+last_reviewed: '2026-07-02'
